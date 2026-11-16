@@ -1,4 +1,4 @@
-import varunPhoto from '../assets/team/IMG_5972.JPG?url';
+import varunPhoto from '../assets/team/Varun.png?url';
 import ponnurajPhoto from '../assets/team/ponnuraj.jpeg';
 import aakashPhoto from '../assets/team/aakashraj-s.png';
 import kishorePhoto from '../assets/team/kishore-kv.jpeg';

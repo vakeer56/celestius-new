@@ -14,6 +14,18 @@ export const teamData = [
     github: "https://github.com/venkatesh-window",
     linkedin: "https://www.linkedin.com/in/venkatesh-gs-80336435a"
   },
+
+    {
+    id: "varun-m",
+    name: "Varun M",
+    image: varunPhoto,
+    role: "Vice President",
+    category: "leadership",
+    division: "Executive Core",
+    github: "https://github.com/vakeer56/",
+    linkedin: "https://www.linkedin.com/in/varun-mahendran/"
+  },
+  
   {
     id: "aakash-raj-s",
     name: "Aakashraj S",
@@ -24,16 +36,7 @@ export const teamData = [
     github: "https://github.com/aakashraj7",
     linkedin: "https://www.linkedin.com/in/aakashraj7/"
   },
-  {
-    id: "varun-m",
-    name: "Varun M",
-    image: varunPhoto,
-    role: "Vice President",
-    category: "leadership",
-    division: "Executive Core",
-    github: "https://github.com/vakeer56/",
-    linkedin: "https://www.linkedin.com/in/varun-mahendran/"
-  },
+
   {
     id: "ponnurajan-r",
     name: "Ponnurajan R",

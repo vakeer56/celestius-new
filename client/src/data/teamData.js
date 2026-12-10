@@ -2,6 +2,7 @@ import varunPhoto from '../assets/team/Varun.png?url';
 import ponnurajPhoto from '../assets/team/ponnuraj.jpeg';
 import aakashPhoto from '../assets/team/aakashraj-s.png';
 import kishorePhoto from '../assets/team/kishore-kv.jpeg';
+import vishnuPhoto from '../assets/team/vishnu_img.jpeg'
 
 
 export const teamData = [
@@ -74,14 +75,26 @@ export const teamData = [
     github: "https://github.com/SG-2111",
     linkedin: "https://www.linkedin.com/in/sanjana-gokulnath-595283372"
   },
-  {
-    id: "khathija-farah-s",
-    name: "Khathija Farah S",
+
+    {
+    id: "vishnu-priyan-p",
+    name: "Vishnu Priyan P",
+    image: vishnuPhoto,
     role: "Event Coordinator",
     category: "events",
     division: "Events & Operations",
-    github: "https://github.com/farahkhathijas",
-    linkedin: "https://www.linkedin.com/in/khathija-farah-601aa7372"
+    github: "https://github.com/vishnupriyan659",
+    linkedin: "https://www.linkedin.com/in/vishnu-priyan-p-b33364380/"
+  },
+
+      {
+    id: "harshini-v",
+    name: "Harshini V",
+    role: "Event Coordinator",
+    category: "events",
+    division: "Events & Operations",
+    github: "https://github.com/vishnupriyan659",
+    linkedin: "https://www.linkedin.com/in/vishnu-priyan-p-b33364380/"
   },
   {
     id: "sowmiya-r",
@@ -93,78 +106,25 @@ export const teamData = [
     linkedin: "https://www.linkedin.com/in/sowmiya-r-275758381"
   },
   {
+    id: "khathija-farah-s",
+    name: "Khathija Farah S",
+    role: "Event Coordinator",
+    category: "events",
+    division: "Events & Operations",
+    github: "https://github.com/farahkhathijas",
+    linkedin: "https://www.linkedin.com/in/khathija-farah-601aa7372"
+  },
+  {
     id: "kishore-k-v",
     name: "Kishore K V",
-    role: "Treasurer",
+    role: "Designer",
     image: kishorePhoto,
-    category: "leadership",
+    category: "designer",
     division: "Executive Core",
     github: "https://github.com/KiShOrE-2008",
     linkedin: "https://www.linkedin.com/in/kishore-k-v-090491349"
   },
-  {
-    id: "akshaya-s",
-    name: "Akshaya S",
-    role: "Event Coordinator",
-    category: "events",
-    division: "Events & Operations",
-    github: "https://github.com/Akshaya-csbs",
-    linkedin: "https://www.linkedin.com/in/akshaya--saravanan/"
-  },
-  {
-    id: "muhammad-yazzir-mr",
-    name: "Muhammad Yazzir M R",
-    role: "Event Coordinator",
-    category: "events",
-    division: "Events & Operations",
-    github: "https://github.com",
-    linkedin: "https://linkedin.com"
-  },
-  {
-    id: "kanagathara-r",
-    name: "Kanagathara R",
-    role: "Public Speaker",
-    category: "creative",
-    division: "Public Speaking",
-    github: "https://github.com/kanagathararajan",
-    linkedin: "https://www.linkedin.com/in/kanagathararajan"
-  },
-  {
-    id: "huzna-fariha",
-    name: "Huzna Fariha",
-    role: "Public Speaker",
-    category: "creative",
-    division: "Public Speaking",
-    github: "https://github.com",
-    linkedin: "https://linkedin.com"
-  },
-  {
-    id: "jos-agaciya-j",
-    name: "Jos Agaciya J",
-    role: "Video Editor",
-    category: "creative",
-    division: "Media & Production",
-    github: "https://github.com/jos-agaciya",
-    linkedin: "https://www.linkedin.com/in/jos-agaciya"
-  },
-  {
-    id: "semmozhi-a",
-    name: "Semmozhi A",
-    role: "Designer",
-    category: "creative",
-    division: "Creative & Design",
-    github: "https://github.com/Semmozhi2008-04-13",
-    linkedin: "http://www.linkedin.com/in/semmozhi"
-  },
-  {
-    id: "ramanathan-manikandan",
-    name: "Ramanathan Manikandan",
-    role: "Public Speaker",
-    category: "creative",
-    division: "Public Speaking",
-    github: "https://github.com",
-    linkedin: "https://linkedin.com"
-  },
+
   {
     id: "logesh-kumar-k",
     name: "Logesh Kumar K",
@@ -174,24 +134,7 @@ export const teamData = [
     github: "https://github.com/Logesh-kr",
     linkedin: "https://www.linkedin.com/in/logesh-kumar-k-15623436b"
   },
-  {
-    id: "aadhithyan-a",
-    name: "Aadhithyan A",
-    role: "Tech Coordinator",
-    category: "technical",
-    division: "Technical Core",
-    github: "https://github.com",
-    linkedin: "https://linkedin.com"
-  },
-  {
-    id: "vishnu-priyan-p",
-    name: "Vishnu Priyan P",
-    role: "Event Coordinator",
-    category: "events",
-    division: "Events & Operations",
-    github: "https://github.com",
-    linkedin: "https://linkedin.com"
-  },
+
   {
     id: "sanjanaa-s",
     name: "Sanjanaa S",
@@ -209,15 +152,6 @@ export const teamData = [
     division: "Technical Core",
     github: "https://github.com/Tb-Gith",
     linkedin: "https://www.linkedin.com/in/tharun-balaji-7807a9382/"
-  },
-  {
-    id: "essakkidevi-a",
-    name: "Essakkidevi A",
-    role: "Event Coordinator",
-    category: "events",
-    division: "Events & Operations",
-    github: "https://github.com",
-    linkedin: "https://linkedin.com"
   },
   {
     id: "abinav-m",
